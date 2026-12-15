@@ -213,10 +213,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
-<img width="973" height="492" alt="image" src="https://github.com/user-attachments/assets/b5e7dd65-1e81-4206-8467-972785837fd9" />
+<img width="987" height="521" alt="image" src="https://github.com/user-attachments/assets/1390dce6-872a-47b0-bed2-d3135a428c36" />
 
 # Output:
-<img width="722" height="127" alt="image" src="https://github.com/user-attachments/assets/e4d3cf7d-bf39-425c-8ec4-15505be7332b" />
+<img width="725" height="122" alt="image" src="https://github.com/user-attachments/assets/6a05d22b-09a3-4e22-8762-643565cc0b14" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
